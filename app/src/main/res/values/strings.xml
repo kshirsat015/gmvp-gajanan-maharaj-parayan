@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GMVP Parayan</string>
+    <string name="app_full_name">Gajanan Maharaj Vaishvik Parayan</string>
+    <string name="mantra_banner">Gan Gan Ganat Bote</string>
+    <string name="jai_gajanan">Jai Gajanan</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_granth">Granth</string>
+    <string name="nav_groups">Groups</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_more">More</string>
+</resources>

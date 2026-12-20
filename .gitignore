@@ -1,0 +1,39 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Generated & cache directories
+build/
+**/build/
+.gradle/
+.kotlin/
+.cxx/
+captures/
+output/
+
+# Local environment & machine-specific config
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keystores & secrets
+*.jks
+*.keystore
+keystore.properties
+app/google-services.json
+google-services.json
+.env
+*.pem
+
+# Cloned external reference skills repo (nested .git)
+skills/
+
+# Node modules (Firebase Cloud Functions)
+firebase/functions/node_modules/

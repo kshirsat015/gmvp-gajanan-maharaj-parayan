@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ग.म.वै.प. पारायण</string>
+    <string name="app_full_name">गजानन महाराज वैश्विक पारायण</string>
+    <string name="mantra_banner">गण गण गणात बोते</string>
+    <string name="jai_gajanan">जय गजानन</string>
+    <string name="nav_home">मुख्य</string>
+    <string name="nav_granth">ग्रंथ</string>
+    <string name="nav_groups">गट</string>
+    <string name="nav_calendar">दिनदर्शिका</string>
+    <string name="nav_more">इतर</string>
+</resources>
